@@ -83,6 +83,12 @@ function Nav({
               {l.label}
             </a>
           ))}
+          <a
+            href="/tools"
+            className="text-sm text-muted hover:text-foreground transition-colors"
+          >
+            Tools
+          </a>
         </nav>
         <div className="flex items-center gap-3">
           <LangSwitch locale={locale} setLocale={setLocale} />
